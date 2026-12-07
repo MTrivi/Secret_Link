@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secret Link</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="top-header">
+      <h1>Secret Link</h1>
+      <p class="subtitle">Trova tutte e 10 le parole Obiettivo, in massimo 4 turni, ed evitando la parola Trappola.</p>
+    </header>
+
+    <section class="hud">
+      <div class="hud-item">
+        <span class="hud-label">Turno</span>
+        <strong id="turn-display" class="hud-value">1 / 4</strong>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Trovate</span>
+        <strong id="points-display" class="hud-value">0 / 10</strong>
+      </div>
+      <button id="toggle-master-btn" class="btn btn-secondary" type="button">Vista Master</button>
+      <button id="reset-game-btn" class="btn btn-secondary" type="button">Nuova griglia</button>
+    </section>
+
+    <section class="hint-box">
+      <div class="hint-inputs">
+        <input
+          id="hint-input"
+          class="text-input"
+          type="text"
+          maxlength="8"
+          placeholder="Indizio (1 parola, max 8 lettere)..."
+          autocomplete="off"
+        />
+        <input
+          id="hint-num-input"
+          class="num-input"
+          type="number"
+          min="1"
+          max="10"
+          value="2"
+        />
+        <button id="set-hint-btn" class="btn btn-primary" type="button">Dai indizio</button>
+      </div>
+      <div class="active-hint-row">
+        <span>Indizio attivo: <strong id="active-hint-display">nessuno</strong></span>
+        <span>Selezionate: <strong id="selected-count">0</strong></span>
+      </div>
+    </section>
+
+    <section id="grid" class="grid" aria-label="Griglia delle parole"></section>
+
+    <section class="actions">
+      <button id="submit-guess-btn" class="btn btn-primary" type="button" disabled>Conferma scelta</button>
+    </section>
+
+    <section id="banner" class="banner" role="status" aria-live="polite">
+      Imposta un indizio per iniziare il turno.
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

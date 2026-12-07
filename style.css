@@ -1,0 +1,240 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  background: #ffffff;
+  color: #121213;
+  font-family: "Clear Sans", "Helvetica Neue", Arial, sans-serif;
+}
+
+.page {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.top-header {
+  text-align: center;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e2e3e5;
+}
+
+.top-header h1 {
+  margin: 0 0 4px;
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 0;
+  color: #565758;
+  font-size: 0.95rem;
+}
+
+.hud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.hud-item {
+  background: #f7f7f8;
+  border: 1px solid #e2e3e5;
+  border-radius: 6px;
+  padding: 8px 14px;
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.hud-label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #565758;
+  font-weight: 700;
+}
+
+.hud-value {
+  font-size: 1.05rem;
+}
+
+.hint-box {
+  background: #f7f7f8;
+  border: 1px solid #e2e3e5;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.hint-inputs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.text-input {
+  flex: 1 1 220px;
+  padding: 10px 12px;
+  border: 1px solid #c6c7ca;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background: #ffffff;
+  color: #121213;
+}
+
+.num-input {
+  width: 76px;
+  padding: 10px 8px;
+  border: 1px solid #c6c7ca;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  text-align: center;
+  background: #ffffff;
+  color: #121213;
+}
+
+.active-hint-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #363738;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tile {
+  min-height: 68px;
+  padding: 8px 6px;
+  border: 1px solid #efefe6;
+  border-radius: 6px;
+  background: #efefe6;
+  color: #121213;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  word-break: break-word;
+  transition: transform 0.08s ease, background-color 0.12s ease, border-color 0.12s ease;
+}
+
+.tile:hover:not(:disabled) {
+  background: #e5e5da;
+}
+
+.tile.selected {
+  background: #5a594e;
+  border-color: #5a594e;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* Vista Master (senza usare blu/bianco/nero) */
+.master-view .tile.kind-target:not(.selected):not(.revealed) {
+  background: #c8dcf5;
+  border-color: #9cbce6;
+}
+
+.master-view .tile.kind-trap:not(.selected):not(.revealed) {
+  background: #2b2b2d;
+  border-color: #2b2b2d;
+  color: #ffffff;
+}
+
+/* Carte già scoperte */
+.tile.revealed {
+  cursor: default;
+  opacity: 0.92;
+}
+
+.tile.revealed.kind-target {
+  background: #b0c4de;
+  border-color: #96aecb;
+  color: #121213;
+}
+
+.tile.revealed.kind-neutral {
+  background: #dcdcdc;
+  border-color: #c8c8c8;
+  color: #4a4a4c;
+}
+
+.tile.revealed.kind-trap {
+  background: #121213;
+  border-color: #121213;
+  color: #ffffff;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.btn {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: #121213;
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background: #ffffff;
+  color: #121213;
+  border: 1px solid #c6c7ca;
+}
+
+.banner {
+  background: #f7f7f8;
+  border: 1px solid #e2e3e5;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 0.94rem;
+  line-height: 1.45;
+  color: #121213;
+}
+
+@media (max-width: 680px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .tile {
+    min-height: 58px;
+    font-size: 0.78rem;
+  }
+}
