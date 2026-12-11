@@ -5,7 +5,8 @@
 body {
   margin: 0;
   padding: 24px 16px;
-  background: #ffffff;
+  background: #c7e6f0;
+  background: radial-gradient(circle, rgba(199, 230, 240, 1) 0%, rgba(242, 248, 252, 1) 100%);
   color: #121213;
   font-family: "Clear Sans", "Helvetica Neue", Arial, sans-serif;
 }
@@ -64,6 +65,18 @@ body {
 
 .hud-value {
   font-size: 1.05rem;
+}
+
+.level-select {
+  padding: 9px 12px;
+  border-radius: 999px;
+  border: 1px solid #c6c7ca;
+  background: #ffffff;
+  color: #121213;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
 }
 
 .hint-box {
@@ -136,7 +149,7 @@ body {
   justify-content: center;
   text-align: center;
   word-break: break-word;
-  transition: transform 0.08s ease, background-color 0.12s ease, border-color 0.12s ease;
+  transition: transform 0.08s ease, background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
 }
 
 .tile:hover:not(:disabled) {
@@ -150,10 +163,9 @@ body {
   transform: translateY(-1px);
 }
 
-/* Vista Master (senza usare blu/bianco/nero) */
 .master-view .tile.kind-target:not(.selected):not(.revealed) {
-  background: #c8dcf5;
-  border-color: #9cbce6;
+  background: #dcead9;
+  border-color: #9ec299;
 }
 
 .master-view .tile.kind-trap:not(.selected):not(.revealed) {
@@ -162,28 +174,53 @@ body {
   color: #ffffff;
 }
 
-/* Carte già scoperte */
+/* Vista Master in modalità squadre */
+.master-view .tile.kind-blue:not(.selected):not(.revealed) {
+  background: #dbeafe;
+  border-color: #60a5fa;
+  color: #1e3a8a;
+}
+
+.master-view .tile.kind-red:not(.selected):not(.revealed) {
+  background: #fee2e2;
+  border-color: #f87171;
+  color: #7f1d1d;
+}
+
 .tile.revealed {
   cursor: default;
-  opacity: 0.92;
+  opacity: 0.96;
 }
 
 .tile.revealed.kind-target {
-  background: #b0c4de;
-  border-color: #96aecb;
-  color: #121213;
+  background: #eaf7ee;
+  border-color: #15803d;
+  color: #15803d;
 }
 
 .tile.revealed.kind-neutral {
-  background: #dcdcdc;
-  border-color: #c8c8c8;
-  color: #4a4a4c;
+  background: #fdecec;
+  border-color: #b91c1c;
+  color: #b91c1c;
 }
 
 .tile.revealed.kind-trap {
   background: #121213;
   border-color: #121213;
   color: #ffffff;
+}
+
+/* Tessere scoperte in modalità squadre */
+.tile.revealed.kind-blue {
+  background: #eff6ff;
+  border-color: #1d4ed8;
+  color: #1d4ed8;
+}
+
+.tile.revealed.kind-red {
+  background: #fef2f2;
+  border-color: #b91c1c;
+  color: #b91c1c;
 }
 
 .actions {
@@ -226,6 +263,80 @@ body {
   font-size: 0.94rem;
   line-height: 1.45;
   color: #121213;
+}
+
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: rgba(18, 18, 19, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 9999;
+}
+
+.modal-backdrop.hidden {
+  display: none;
+}
+
+.modal-card {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  max-height: 85vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid #e2e3e5;
+  border-radius: 10px;
+  padding: 22px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.modal-card h2 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.modal-close {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #c6c7ca;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #121213;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-close:hover {
+  background: #f7f7f8;
+}
+
+.modal-card p {
+  margin: 0 0 12px;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  color: #363738;
+}
+
+.modal-card p:last-child {
+  margin-bottom: 0;
 }
 
 @media (max-width: 680px) {
