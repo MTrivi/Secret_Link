@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "version": 1,
+    "defaultQuotaPerUrn": 3
+  },
+  "urns": {
+    "tempo": [
+      "ALBA", "TRAMONTO", "SECOLO", "MINUTO", "EPOCA", "DOMANI",
+      "STAGIONE", "OROLOGIO", "NOTTE", "SECONDO", "Mattina",
+      "Pomeriggio", "Sera", "Notte", "Giorno", "Settimana", "Mese", "Anno",
+        "Tempo", "Ora", "Minuto", "Secondo", "Oggi", "Ieri", "Domani", "Lunedì",
+        "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato", "Domenica",
+        "Primavera", "Estate", "Autunno", "Inverno"
+    ],
+    "casa": [
+      "CUCINA", "DIVANO", "CANTINA", "SOFFITTA", "BALCONE", "SPECCHIO",
+      "SCALE", "TAPPETO", "FORNO", "ARMADIO", "CORRIDOIO", "LAMPADA"
+    ],
+    "citta": [
+      "PIAZZA", "METRO", "PONTE", "VICOLO", "STAZIONE", "PORTO",
+      "FARO", "MERCATO", "PARCO", "ROTONDA", "MUSEO", "PERIFERIA",
+        "Città", "Paese", "Strada", "Via", "Piazza", "Giardino",
+        "Scuola", "Università", "Classe", "Lezione", "Lavoro", "Ufficio",
+        "Azienda", "Negozio", "Mercato", "Supermercato", "Banca", "Posta",
+        "Ospedale", "Farmacia"
+    ],
+    "cibo": [
+      "PIZZA", "LIMONE", "MIELE", "FORMAGGIO", "CAFFE", "RISO",
+      "PANE", "CIOCCOLATO", "OLIVA", "BRODO", "TORTA", "SALE", "Cibo",
+       "Pasta", "Carne", "Frutta", "Mela", "Banana", "Arancia", "Limone",
+        "Uva", "Fragola", "Verdura", "Pomodoro", "Patata", "Carota", "Cipolla",
+        "Aglio", "Latte", "Uovo", "Burro", "Olio", "Zucchero", "Caffè", "Tè",
+        "Vino", "Birra", "Liquore", "Marmellata", "Colazione", "Pranzo", "Cena",
+    ],
+    "natura": [
+      "FIUME", "BOSCO", "DESERTO", "GHIACCIO", "ISOLA", "VULCANO",
+      "NEBBIA", "SCOGLIERA", "PRATO", "CASCATA", "VALLE", "VENTO", "Sole",
+      "Luna", "Stella", "Cielo", "Nuvola", "Pioggia", "Vento", "Neve",
+      "Mare", "Spiaggia", "Onda", "Acqua", "Fuoco", "Terra", "Aria",
+      "Montagna", "Collina", "Bosco", "Albero", "Foglia", "Fiore", "Erba",
+    ],
+    "oggetti": [
+      "CHIAVE", "BUSSOLA", "MONETA", "ZAINO", "FORBICI", "TELAIO",
+      "CORDA", "VETRO", "LENTE", "MARTELO", "TIMBRO", "SPAGO", "Televisione",
+      "Farfalla", "Telefono", "Computer", "Schermo", "Tastiera", "Mouse",
+      "Libro", "Quaderno", "Penna", "Matita", "Foglio", "Giornale", "Rivista",
+      "Lettera",
+    ],
+      "Umani e persone famose": [
+          "Donna","Uomo","Bambino","Bambina","Ragazzo","Ragazza", "Famiglia"
+    ],
+      "Concetti": [
+          "Programma", "Parola", "Frase", "Storia", "Voce", "Musica", "Canzone",
+          "Suono", "Rumore", "Silenzio", "Luce", "Ombra", "Esame", "Compito"
+    ], 
+      "Colori": [],
+      "Mezzi di trasporto": [
+          "Auto", "Macchina", "Treno", "Autobus", "Bicicletta", "Moto", "Aereo",
+          "Nave", "Biglietto"
+    ],
+      "Animali": [
+          "Animale", "Cane", "Gatto", "Uccello", "Pesce", "Cavallo", "Mucca",
+          "Pecora", "Lupo", "Orso", "Coniglio", "Topo", "Insetto","Ape", "Formica",
+          "Ragno",
+      ],
+      "Aggettivi": ["Idiota", "Stupido", "Grande", "Piccolo", "Inutile"]
+  }
+}

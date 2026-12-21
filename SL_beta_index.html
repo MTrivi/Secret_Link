@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secret Link</title>
+  <link rel="stylesheet" href="SL_beta_style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="top-header">
+      <h1>Secret Link</h1>
+      <p id="goal-subtitle" class="subtitle">Trova tutte le 9 parole obiettivo in massimo 4 turni.</p>
+    </header>
+
+    <section class="top-controls" aria-label="Controlli principali">
+      <select id="mode-select" class="level-select" aria-label="Modalita di gioco">
+        <option value="coop" selected>Co-op</option>
+        <option value="teams">A squadre</option>
+        <!-- Predisposizione Versione 1.0+ -->
+        <!-- <option value="battle_royale">Battle Royale</option> -->
+        <!-- <option value="daily_puzzle">Puzzle del giorno</option> -->
+      </select>
+      <button id="open-rules-btn" class="btn btn-secondary" type="button">Regole</button>
+      <button id="reset-game-btn" class="btn btn-secondary" type="button">Nuova griglia</button>
+    </section>
+
+    <section class="control-panel" aria-label="Stato partita e indizio">
+      <div class="hud">
+        <div class="hud-item">
+          <span class="hud-label">Turno</span>
+          <strong id="turn-display" class="hud-value">1 / 4</strong>
+        </div>
+        <div id="coop-points-hud" class="hud-item">
+          <span class="hud-label">Trovate</span>
+          <strong id="points-display" class="hud-value">0 / 9</strong>
+        </div>
+        <div id="teams-score-hud" class="hud-item" style="display: none;">
+          <span class="hud-label">Squadre</span>
+          <strong id="teams-score-display" class="hud-value">Blu 0 · Rosso 0</strong>
+        </div>
+        <select id="level-select" class="level-select" aria-label="Difficolta">
+          <option value="9" selected>Veloce</option>
+          <option value="11">Normale</option>
+          <option value="13">Difficile</option>
+          <option value="15">Impossibile</option>
+        </select>
+        <button id="toggle-master-btn" class="btn btn-secondary" type="button">Vista Master</button>
+      </div>
+
+      <div class="hint-inputs">
+        <input
+          id="hint-input"
+          class="text-input"
+          type="text"
+          maxlength="8"
+          placeholder="Indizio (1 parola, max 8 lettere)..."
+          autocomplete="off"
+        />
+        <input
+          id="hint-num-input"
+          class="num-input"
+          type="number"
+          min="1"
+          max="15"
+          value="2"
+        />
+        <button id="set-hint-btn" class="btn btn-primary" type="button">Dai indizio</button>
+      </div>
+
+      <div class="active-hint-row">
+        <span id="hint-status-slot">Indizio attivo: <strong id="active-hint-display">nessuno</strong></span>
+        <span>Selezionate: <strong id="selected-count">0</strong></span>
+      </div>
+    </section>
+
+    <section id="grid" class="grid" aria-label="Griglia delle parole"></section>
+
+    <section class="actions">
+      <button id="submit-guess-btn" class="btn btn-primary" type="button" disabled>Conferma scelta</button>
+    </section>
+
+    <section id="banner" class="banner" role="status" aria-live="polite">
+      Imposta un indizio per iniziare il turno.
+    </section>
+  </main>
+
+  <div id="rules-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="rules-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="rules-title">Regole</h2>
+        <button id="close-rules-btn" class="modal-close" type="button" aria-label="Chiudi regole">&times;</button>
+      </div>
+      <p>
+        <b>Benvenuto in Secret Link!</b> In <b>Co-op</b> fai indovinare ai tuoi amici le parole obiettivo entro 4 turni, evitando la carta trappola (in nero).
+      </p>
+      <p>
+        Scegliete un <b>Master</b>: dopo aver visto le parole in <b>Vista Master</b>, inserisci un indizio e il numero di parole collegate, poi clicca <b>Dai indizio</b> (la vista passa automaticamente a <b>Vista Team</b>).
+      </p>
+      <p>
+        Se confermi meno carte del previsto, il resto si accumula come <b>carryover</b> (visibile in grigio, es. <code>3 (+1)</code>) e amplia il range di selezione nei turni successivi. Un turno perfetto sblocca il doppio indizio (fino a 16 caratteri con spazi).
+      </p>
+      <p>
+        <b>Livelli Co-op:</b> Veloce (9), Normale (11), Difficile (13), Impossibile (15).<br />
+        <b>Livelli A squadre:</b> Veloce (9 punti, 9-9-4-2) o Normale (11 punti, 11-11-0-2).
+      </p>
+    </div>
+  </div>
+
+  <script src="SL_beta_game.js"></script>
+</body>
+</html>
