@@ -720,7 +720,7 @@ function renderInviteGate() {
 
 async function startWithWords(forceReload = false) {
   if (!cachedWordSource || forceReload) {
-    const response = await fetch("./words.json");
+    const response = await fetch("./SL_beta_words.json");
     if (!response.ok) throw new Error(`Errore HTTP ${response.status}`);
     cachedWordSource = await response.json();
   }
