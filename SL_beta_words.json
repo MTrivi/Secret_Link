@@ -30,21 +30,21 @@
        "Pasta", "Carne", "Frutta", "Mela", "Banana", "Arancia", "Limone",
         "Uva", "Fragola", "Verdura", "Pomodoro", "Patata", "Carota", "Cipolla",
         "Aglio", "Latte", "Uovo", "Burro", "Olio", "Zucchero", "Caffè", "Tè",
-        "Vino", "Birra", "Liquore", "Marmellata", "Colazione", "Pranzo", "Cena",
+        "Vino", "Birra", "Liquore", "Marmellata", "Colazione", "Pranzo", "Cena"
     ],
     "natura": [
       "FIUME", "BOSCO", "DESERTO", "GHIACCIO", "ISOLA", "VULCANO",
       "NEBBIA", "SCOGLIERA", "PRATO", "CASCATA", "VALLE", "VENTO", "Sole",
       "Luna", "Stella", "Cielo", "Nuvola", "Pioggia", "Vento", "Neve",
       "Mare", "Spiaggia", "Onda", "Acqua", "Fuoco", "Terra", "Aria",
-      "Montagna", "Collina", "Bosco", "Albero", "Foglia", "Fiore", "Erba",
+      "Montagna", "Collina", "Bosco", "Albero", "Foglia", "Fiore", "Erba"
     ],
     "oggetti": [
       "CHIAVE", "BUSSOLA", "MONETA", "ZAINO", "FORBICI", "TELAIO",
       "CORDA", "VETRO", "LENTE", "MARTELO", "TIMBRO", "SPAGO", "Televisione",
       "Farfalla", "Telefono", "Computer", "Schermo", "Tastiera", "Mouse",
       "Libro", "Quaderno", "Penna", "Matita", "Foglio", "Giornale", "Rivista",
-      "Lettera",
+      "Lettera"
     ],
       "Umani e persone famose": [
           "Donna","Uomo","Bambino","Bambina","Ragazzo","Ragazza", "Famiglia"
@@ -61,8 +61,8 @@
       "Animali": [
           "Animale", "Cane", "Gatto", "Uccello", "Pesce", "Cavallo", "Mucca",
           "Pecora", "Lupo", "Orso", "Coniglio", "Topo", "Insetto","Ape", "Formica",
-          "Ragno",
+          "Ragno"
       ],
-      "Aggettivi": ["Idiota", "Stupido", "Grande", "Piccolo", "Inutile"]
+      "Aggettivi": ["Idiota", "Fantastico", "Grande", "Piccolo", "Colorato", "Bello", "Brutto", "Tondo"]
   }
 }
